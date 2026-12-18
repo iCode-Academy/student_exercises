@@ -51,10 +51,9 @@ git push -u origin exercise_01
 ## Teacher review
 
 Open the PR in Buzz and check the changed files and test evidence.
-On GitHub use **Files changed → Review changes** to request changes
-or approve. New code dismisses stale approvals. One eligible reviewer
-other than the author must approve before a maintainer merges. This
-applies to admins too. Record grades privately in the LMS.
+Ask for corrections if needed. Once the latest commit looks ready, merge
+on GitHub without a separate approval. Every change to main requires a PR,
+including staff changes. Keep student access read-only and grades in the LMS.
 
 For the first live trial, verify that the learner cannot merge, request
 one revision, confirm the PR updates, then review the latest commit.
